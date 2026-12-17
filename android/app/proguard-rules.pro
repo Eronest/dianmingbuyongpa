@@ -1,1 +1,3 @@
-# Keep default app behavior; project-specific keep rules can be added here.
+-keep class com.k2fsa.sherpa.onnx.** { *; }
+-keep class com.classroomassistant.speech.** { *; }
+-dontwarn com.k2fsa.sherpa.onnx.**
