@@ -2,7 +2,6 @@ package com.classroomassistant.core.speech;
 
 import java.text.Normalizer;
 import java.util.*;
-import java.util.locale.Locale;
 import java.util.regex.Pattern;
 import net.sourceforge.pinyin4j.PinyinHelper;
 import net.sourceforge.pinyin4j.format.HanyuPinyinCaseType;
